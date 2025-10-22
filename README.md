@@ -1,3 +1,7 @@
+Name: Md: Habibul Bashar
+
+University: University of information technology and sciences
+
 Rock Paper Scissors AI
 
 A simple interactive Rock-Paper-Scissors game built with HTML, CSS, and JavaScript.  
@@ -26,3 +30,4 @@ Live Demo:
 [View on GitHub Pages](https://github.com/panda6999)
 
 Made with by [Habibul Bashar]
+
