@@ -1,2 +1,28 @@
-# Rock-Paper-Scissors
-Rock-Paper-Scissors AI  is a web-based game built with  HTML, CSS, and JavaScript, where players face an adaptive AI opponent that learns from their past moves. The game features a clean, responsive interface with live score tracking and showcases skills in DOM manipulation, game logic, and basic AI strategy using pure JavaScript.
+Rock Paper Scissors AI
+
+A simple interactive Rock-Paper-Scissors game built with HTML, CSS, and JavaScript.  
+The AI opponent learns from your previous moves and adapts its strategy!
+
+Technologies:
+- HTML
+- CSS
+- JavaScript (Vanilla)
+
+Features:
+- Adaptive AI opponent
+- Score tracking (Wins / Losses / Draws)
+- Simple, responsive UI
+- Reset game option
+
+Learning Highlights:
+- DOM manipulation and event handling
+- Basic AI decision-making using frequency analysis
+- Local in-memory state management
+
+Screenshot:
+(Add your screenshot or GIF here)
+
+Live Demo:
+[View on GitHub Pages](https://github.com/panda6999)
+
+Made with by [Habibul Bashar]
