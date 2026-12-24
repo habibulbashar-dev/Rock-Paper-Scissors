@@ -1,33 +1,17 @@
-Name: Md: Habibul Bashar
+# Rock Paper Scissors with an Adaptive Opponent
 
-University: University of information technology and sciences
+A browser game where the computer learns from how you play.
 
-Rock Paper Scissors AI
+**Play it:** https://panda6999.github.io/Rock-Paper-Scissors/
 
-A simple interactive Rock-Paper-Scissors game built with HTML, CSS, and JavaScript.  
-The AI opponent learns from your previous moves and adapts its strategy!
+## How the opponent works
 
-Technologies:
-- HTML
-- CSS
-- JavaScript (Vanilla)
+The game counts how often you choose rock, paper and scissors. In about 80% of rounds it plays the move that beats your most common choice. In the rest it plays at random, so it stays unpredictable.
 
-Features:
-- Adaptive AI opponent
-- Score tracking (Wins / Losses / Draws)
-- Simple, responsive UI
-- Reset game option
+## Features
 
-Learning Highlights:
-- DOM manipulation and event handling
-- Basic AI decision-making using frequency analysis
-- Local in-memory state management
+- Adaptive opponent
+- Score for wins, losses and draws
+- Reset button that also clears what the opponent has learned
 
-Screenshot:
-(Add your screenshot or GIF here)
-
-Live Demo:
-[View on GitHub Pages](https://github.com/panda6999)
-
-Made with by [Habibul Bashar]
-
+**Built with:** HTML, CSS, JavaScript
