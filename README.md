@@ -2,7 +2,7 @@
 
 A browser game where the computer learns from how you play.
 
-**Play it:** https://panda6999.github.io/Rock-Paper-Scissors/
+**Play it:** https://habibulbashar-dev.github.io/Rock-Paper-Scissors/
 
 ## How the opponent works
 
